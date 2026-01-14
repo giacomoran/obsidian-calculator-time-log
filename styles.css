@@ -1,0 +1,96 @@
+/* Time Log Calculator Plugin Styles */
+
+/* Position modal at top of screen like command palette */
+.time-log-modal {
+	position: fixed;
+	top: 10%;
+	left: 50%;
+	transform: translateX(-50%);
+	width: auto;
+	max-width: 400px;
+	min-width: 300px;
+}
+
+/* Remove default modal centering */
+.time-log-modal .modal-content {
+	margin: 0;
+	padding: var(--size-4-3);
+}
+
+/* Hide modal title bar for minimal look */
+.time-log-modal .modal-title {
+	display: none;
+}
+
+/* Hide close button - use Esc instead */
+.time-log-modal .modal-close-button {
+	display: none;
+}
+
+/* Input container - horizontal layout */
+.time-log-inputs {
+	display: flex;
+	align-items: center;
+	gap: var(--size-4-2);
+	margin-bottom: var(--size-4-2);
+}
+
+.time-log-input-group {
+	flex: 1;
+}
+
+/* Time input styling */
+.time-log-input {
+	width: 100%;
+	padding: var(--size-4-2) var(--size-4-3);
+	font-size: var(--font-ui-medium);
+	font-family: var(--font-monospace);
+	text-align: center;
+	border: 1px solid var(--background-modifier-border);
+	border-radius: var(--radius-s);
+	background: var(--background-primary);
+	color: var(--text-normal);
+}
+
+.time-log-input:focus {
+	border-color: var(--interactive-accent);
+	outline: none;
+	box-shadow: 0 0 0 2px var(--background-modifier-border-focus);
+}
+
+.time-log-input::placeholder {
+	color: var(--text-muted);
+}
+
+/* Arrow separator */
+.time-log-separator {
+	color: var(--text-muted);
+	font-size: var(--font-ui-large);
+	flex-shrink: 0;
+}
+
+/* Error message */
+.time-log-error {
+	color: var(--text-error);
+	font-size: var(--font-ui-small);
+	min-height: 1.2em;
+	margin-bottom: var(--size-4-1);
+	opacity: 0;
+	transition: opacity 150ms ease;
+}
+
+.time-log-error.visible {
+	opacity: 1;
+}
+
+/* Hint text */
+.time-log-hint {
+	color: var(--text-faint);
+	font-size: var(--font-ui-smaller);
+	text-align: center;
+}
+
+/* Content area padding */
+.time-log-content {
+	padding: var(--size-4-3);
+}

@@ -1,0 +1,9 @@
+{
+	"id": "time-log-calculator",
+	"name": "Time Log Calculator",
+	"version": "1.0.0",
+	"minAppVersion": "0.15.0",
+	"description": "Calculate time duration and copy formatted time log entries to clipboard.",
+	"author": "Giacomo Randazzo",
+	"isDesktopOnly": false
+}
